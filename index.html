@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Elany &amp; Lucas</title>
+<meta name="description" content="Convite de casamento — Elany &amp; Lucas">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Alex+Brush&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="card">
+
+  <!-- ======================= CAPA / ENVELOPE ======================= -->
+  <div class="cover" id="cover">
+    <div class="cover__crease cover__crease--top" aria-hidden="true"></div>
+    <div class="cover__crease cover__crease--bottom" aria-hidden="true"></div>
+
+    <div class="cover__top">
+      <div class="monogram">
+        <img src="assets/monogram-wreath.png" alt="" class="monogram__wreath">
+        <span class="monogram__letters">E<span class="monogram__amp">&amp;</span>L</span>
+      </div>
+      <p class="cover__names">Elany &amp; Lucas</p>
+      <img src="assets/leaf-divider.png" alt="" class="cover__divider">
+    </div>
+
+    <button class="cover__tap" id="tapToOpen" type="button">
+      <span>Toque para abrir</span>
+      <svg class="cover__arrow" width="16" height="26" viewBox="0 0 16 26" fill="none">
+        <path d="M8 1v22M8 23l6-6M8 23 2 17" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+    <img src="assets/bow.png" alt="" class="cover__bow" id="coverBow">
+  </div>
+
+  <!-- ======================= CONTEÚDO ======================= -->
+  <main class="content" id="content">
+
+    <!-- ---------- BOAS-VINDAS ---------- -->
+    <section class="panel panel--welcome">
+      <div class="panel__photo">
+        <img src="assets/couple-2.jpg" alt="Lucas beija a testa de Elany, ao entardecer, sob uma árvore">
+        <div class="panel__photo-fade"></div>
+      </div>
+
+      <img src="assets/foliage-corner-1.png" alt="" class="deco deco--welcome-left">
+      <img src="assets/foliage-scatter-1.png" alt="" class="deco deco--welcome-right">
+
+      <div class="panel__body">
+        <p class="eyebrow eyebrow--big">O nosso pra sempre<br>começa aqui</p>
+
+        <blockquote class="verse">
+          <p>“Para que todos vejam, e saibam, e considerem, e juntamente entendam que a mão do Senhor fez isto.”</p>
+          <cite>Isaías 41:20</cite>
+        </blockquote>
+
+        <div class="names">
+          <span class="names__blob" aria-hidden="true"></span>
+          <span class="names__line names__line--first">Elany<span class="names__amp">&amp;</span></span>
+          <span class="names__line names__line--second">Lucas</span>
+        </div>
+
+        <p class="blessing">Com a benção de Deus<br>convidamos você para<br>esse dia especial</p>
+      </div>
+    </section>
+
+    <!-- ---------- DATA / CONTAGEM ---------- -->
+    <section class="panel panel--date">
+      <p class="eyebrow">A realizar-se no dia</p>
+
+      <p class="big-date">
+        <span id="dd">07</span><i>|</i><span id="mm">11</span><i>|</i><span id="yy">26</span>
+      </p>
+      <p class="at-time">Ás <span id="hh">16:30</span> h</p>
+
+      <div class="ornament" aria-hidden="true"><span></span><i>❖</i><span></span></div>
+
+      <p class="countdown-label">Contagem Regressiva</p>
+      <div class="countdown" id="countdown" role="timer" aria-live="polite">
+        <span id="cd-days">00</span><i>:</i><span id="cd-hours">00</span><i>:</i><span id="cd-min">00</span><i>:</i><span class="countdown__secs" id="cd-sec">00</span>
+      </div>
+
+      <div class="panel__photo panel__photo--torn">
+        <img src="assets/couple-1-bw.jpg" alt="Elany e Lucas de mãos dadas em um campo, em preto e branco">
+        <svg class="torn-edge" viewBox="0 0 500 40" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,40 L0,14 L18,22 L36,8 L54,20 L72,6 L90,18 L108,4 L126,16 L144,2 L162,14 L180,6 L198,18 L216,4 L234,16 L252,2 L270,14 L288,6 L306,18 L324,4 L342,16 L360,2 L378,14 L396,6 L414,18 L432,4 L450,16 L468,2 L486,14 L500,8 L500,40 Z" fill="var(--cream)"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ---------- AÇÕES / MENSAGEM FINAL ---------- -->
+    <section class="panel panel--actions">
+      <img src="assets/foliage-corner-1.png" alt="" class="deco deco--actions-tl">
+      <img src="assets/foliage-corner-2.png" alt="" class="deco deco--actions-bl">
+
+      <div class="actions">
+        <a class="pill" href="#" id="giftLink" target="_blank" rel="noopener">Lista de Presentes</a>
+        <a class="pill" href="https://maps.google.com" id="mapsLink" target="_blank" rel="noopener">Localização</a>
+        <button class="pill" id="rsvpOpen" type="button">Confirme sua presença</button>
+      </div>
+
+      <p class="privacy-note">
+        Querido convidado.<br>
+        Este convite é individual e feito com muito cuidado, por isso pedimos com
+        muito carinho que ele não seja repassado ou estendido a outras pessoas,
+        isto ajuda a manter a organização, o conforto e a experiência de todos os convidados.<br>
+        <strong>Muito Obrigado!</strong>
+      </p>
+    </section>
+
+  </main>
+</div>
+
+<!-- ======================= MODAL RSVP ======================= -->
+<div class="modal" id="rsvpModal" aria-hidden="true">
+  <div class="modal__backdrop" id="rsvpBackdrop"></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="rsvpTitle">
+    <button class="modal__close" id="rsvpClose" aria-label="Fechar">✕</button>
+
+    <div id="rsvpFormWrap">
+      <p class="eyebrow">Confirme sua presença</p>
+      <h2 id="rsvpTitle" class="modal__title">Contamos com você</h2>
+
+      <form id="rsvpForm" novalidate>
+        <div class="field">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+          <span class="field__error" data-error-for="nome"></span>
+        </div>
+
+        <fieldset class="field field--radio">
+          <legend>Você poderá comparecer?</legend>
+          <div class="radio-group">
+            <label class="radio-pill">
+              <input type="radio" name="presenca" value="sim" required>
+              <span>Sim, estarei lá</span>
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="presenca" value="nao">
+              <span>Não poderei</span>
+            </label>
+          </div>
+          <span class="field__error" data-error-for="presenca"></span>
+        </fieldset>
+
+        <div class="field" id="guestsField">
+          <label for="acompanhantes">Acompanhantes</label>
+          <select id="acompanhantes" name="acompanhantes">
+            <option value="0">Só eu</option>
+            <option value="1">+1</option>
+            <option value="2">+2</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-submit">Enviar confirmação</button>
+      </form>
+    </div>
+
+    <div id="rsvpSuccess" hidden>
+      <span class="rsvp-success-icon">✓</span>
+      <h3>Presença confirmada!</h3>
+      <p id="rsvpSuccessText">Obrigado por fazer parte do nosso dia.</p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
